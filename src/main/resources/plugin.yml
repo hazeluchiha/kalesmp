@@ -1,0 +1,11 @@
+name: KaleSMP
+version: '1.0'
+main: me.kalesmp.KaleSMP
+api-version: '1.21'
+commands:
+  grace:
+    description: Manage the grace period
+    usage: "/grace set <time> | /grace stop"
+permissions:
+  kalesmp.admin:
+    default: op
